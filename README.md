@@ -1,6 +1,6 @@
 # Sunnypaws-privacy
 
-Public pages for the web game **Sunny Paws: Fluffy Valley** by Canal Grid. Static HTML in Thai and English, no build step, nothing loaded from other sites. Served by GitHub Pages.
+Public privacy pages for the **Sunny Paws: Fluffy Valley** app for iOS and Android, by Canal Grid. Static HTML in Thai and English, no build step, nothing loaded from other sites. Served by GitHub Pages.
 
 | Page | File | URL |
 |---|---|---|
@@ -14,16 +14,18 @@ Public pages for the web game **Sunny Paws: Fluffy Valley** by Canal Grid. Stati
 sed -e 's|href="delete-account.html|href="privacy/delete-account.html|g; s|\.\./icon.png|icon.png|g' privacy/index.html > index.html
 ```
 
-## What the policy describes (December 2026)
+## What the app has to do so that this policy is true
 
-- The save, pictures and settings stay in the player's browser. No account, no database, no analytics, no ads.
-- Hosting by Cloudflare. The entrance check uses country, network name and browser type and stores nothing.
-- Two necessary cookies, one of them on iPhone and iPad only.
+- Save the farm, pictures and settings on the device only, and send none of them anywhere.
+- No sign-in and no entry code. Save no password, PIN, one-time code or anything worked out from one.
+- No advertising, analytics or crash-report SDK. No advertising or device identifiers.
+- No access to location, contacts, camera or microphone. The photo library only to add a picture the player saves.
 - No real-money purchases yet.
+
+The trial version on the web is not covered: it is hosted differently and has an entry code.
 
 ## Update the pages and their date before any of these goes live
 
-- buying diamonds with real money (payment company, purchase records, refunds)
-- sign-in or cloud save, notifications, ads or analytics
-- a store app for Android or iOS (add its package name)
-- opening the game in more countries
+- buying diamonds with real money (purchase records, refunds)
+- ads or analytics of any kind
+- sign-in, cloud save or notifications
